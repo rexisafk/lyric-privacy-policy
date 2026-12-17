@@ -20,4 +20,4 @@ By using our bot, you hereby consent to our Privacy Policy and agree to its term
 
 Update
 
-This Privacy Policy was last updated on 08/01/2024. If there will be any update, amendment, or changes to our Privacy Policy, those changes will be prominently posted here
+This Privacy Policy was last updated on 11/11/2026. If there will be any update, amendment, or changes to our Privacy Policy, those changes will be prominently posted here
